@@ -1,0 +1,4 @@
+treeFarmCost 15
+treeFarmProduction 1
+sawmillCost 65
+sawmillProduction 3
